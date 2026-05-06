@@ -10,12 +10,12 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("Estacionamento_dapper")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("estacionamento_dapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
-[assembly: System.Reflection.AssemblyProductAttribute("Estacionamento_dapper")]
-[assembly: System.Reflection.AssemblyTitleAttribute("Estacionamento_dapper")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b7d6689fa5cb99d39749ace93bad233ce19ae46")]
+[assembly: System.Reflection.AssemblyProductAttribute("estacionamento_dapper")]
+[assembly: System.Reflection.AssemblyTitleAttribute("estacionamento_dapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 
 // Gerado pela classe WriteCodeFragment do MSBuild.
